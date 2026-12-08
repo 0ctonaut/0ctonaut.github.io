@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T07:37:38+08:00",
+  "generatedAt": "2026-12-08T17:56:38+08:00",
   "banks": [
     {
       "id": "boc",
@@ -9,7 +9,7 @@
       "category": "国有银行",
       "url": "https://www.bankofchina.com/sourcedb/whpj/",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "ccb",
@@ -18,7 +18,7 @@
       "url": "https://www2.ccb.com/cn/home/news/jshckpj_new.xml",
       "pageUrl": "https://ebank2.ccb.com/chn/forex/exchange-quotations.shtml",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "cmb",
@@ -27,7 +27,7 @@
       "url": "https://fx.cmbchina.com/api/v1/fx/rate",
       "pageUrl": "https://fx.cmbchina.com/hq/",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "bob",
@@ -36,7 +36,7 @@
       "url": "https://www.bankofbeijing.com.cn/api/foreignRate/queryList",
       "pageUrl": "https://www.bankofbeijing.com.cn/personal/second/personalExchangeRate",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "icbc",
@@ -45,7 +45,7 @@
       "url": "https://papi.icbc.com.cn/exchanges/ns/getLatest",
       "pageUrl": "https://open.icbc.com.cn/icbc/apip/api_list.html",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "abc",
@@ -54,7 +54,7 @@
       "url": "https://ewealth.abchina.com/app/data/api/DataService/ExchangeRateV2",
       "pageUrl": "https://app.abchina.com/static/app/ll/ExchangeRate/",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "psbc",
@@ -62,9 +62,8 @@
       "category": "国有银行",
       "url": "https://s.psbc.com/portal/PsbcService/foreignexchange/curr",
       "pageUrl": "https://www.psbc.com/cn/common/bjfw/whpjcx/",
-      "status": "error",
-      "attemptedAt": "2026-12-08T07:37:38+08:00",
-      "message": "采集失败，保留上次报价"
+      "status": "ok",
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "bocom",
@@ -73,7 +72,7 @@
       "url": "https://www.bankcomm.com/SITE/queryExchangeResult.do",
       "pageUrl": "https://www.bankcomm.com/BankCommSite/zonghang/cn/newWhpj/foreignExchangeSearch_Cn.html",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "citic",
@@ -82,7 +81,7 @@
       "url": "https://etrade.citicbank.com/portalweb/cms/getForeignExchRate.htm",
       "pageUrl": "https://www.citicbank.com/common/financialnews/news/202408/t20240829_3540192.html",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "spdb",
@@ -91,7 +90,7 @@
       "url": "https://www.spdb.com.cn/api/search",
       "pageUrl": "https://www.spdb.com.cn/wh_pj/",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "cib",
@@ -100,7 +99,7 @@
       "url": "https://personalbank.cib.com.cn/pers/main/pubinfo/ifxQuotationQuery/list?_search=false&dataSet.rows=80&dataSet.page=1&dataSet.sidx=&dataSet.sort=asc",
       "pageUrl": "https://personalbank.cib.com.cn/pers/main/pubinfo/ifxQuotationQuery.do",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "bosc",
@@ -111,392 +110,392 @@
       "sourceKind": "aggregator",
       "message": "第三方转引，官方直连尚未核验；不参与最优比较",
       "status": "ok",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     }
   ],
   "quotes": [
     {
       "currency": "HKD",
-      "buy": 84.94,
-      "sell": 85.28,
-      "cashBuy": 84.94,
-      "cashSell": 85.28,
+      "buy": 85.07,
+      "sell": 85.41,
+      "cashBuy": 85.07,
+      "cashSell": 85.41,
       "unit": 100,
-      "publishedAt": "2026-12-08T06:44:06+08:00",
+      "publishedAt": "2026-12-08T17:54:45+08:00",
       "bankId": "boc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.bankofchina.com/sourcedb/whpj/"
     },
     {
       "currency": "JPY",
-      "buy": 4.1429,
-      "sell": 4.1749,
-      "cashBuy": 4.1429,
-      "cashSell": 4.1749,
+      "buy": 4.1398,
+      "sell": 4.1718,
+      "cashBuy": 4.1398,
+      "cashSell": 4.1718,
       "unit": 100,
-      "publishedAt": "2026-12-08T06:44:06+08:00",
+      "publishedAt": "2026-12-08T17:54:45+08:00",
       "bankId": "boc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.bankofchina.com/sourcedb/whpj/"
     },
     {
       "currency": "USD",
-      "buy": 665.68,
-      "sell": 668.48,
-      "cashBuy": 665.68,
-      "cashSell": 668.48,
+      "buy": 666.18,
+      "sell": 668.99,
+      "cashBuy": 666.18,
+      "cashSell": 668.99,
       "unit": 100,
-      "publishedAt": "2026-12-08T06:44:06+08:00",
+      "publishedAt": "2026-12-08T17:54:45+08:00",
       "bankId": "boc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.bankofchina.com/sourcedb/whpj/"
     },
     {
       "currency": "USD",
-      "buy": 664.85,
-      "sell": 668.32,
-      "cashBuy": 664.85,
-      "cashSell": 668.32,
+      "buy": 665.58,
+      "sell": 669.05,
+      "cashBuy": 665.58,
+      "cashSell": 669.05,
       "unit": 100,
-      "publishedAt": "2026-12-08T06:03:34+08:00",
+      "publishedAt": "2026-12-08T17:53:54+08:00",
       "bankId": "ccb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www2.ccb.com/cn/home/news/jshckpj_new.xml"
     },
     {
       "currency": "JPY",
-      "buy": 4.1429,
-      "sell": 4.1745,
-      "cashBuy": 4.1429,
-      "cashSell": 4.1745,
+      "buy": 4.1414,
+      "sell": 4.1729,
+      "cashBuy": 4.1414,
+      "cashSell": 4.1729,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:34:06+08:00",
+      "publishedAt": "2026-12-08T17:54:05+08:00",
       "bankId": "ccb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www2.ccb.com/cn/home/news/jshckpj_new.xml"
     },
     {
       "currency": "HKD",
-      "buy": 84.92,
-      "sell": 85.26,
-      "cashBuy": 84.92,
-      "cashSell": 85.26,
+      "buy": 85.06,
+      "sell": 85.4,
+      "cashBuy": 85.06,
+      "cashSell": 85.4,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:32:03+08:00",
+      "publishedAt": "2026-12-08T17:53:54+08:00",
       "bankId": "ccb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www2.ccb.com/cn/home/news/jshckpj_new.xml"
     },
     {
       "currency": "HKD",
-      "buy": 84.94,
-      "sell": 85.28,
-      "cashBuy": 84.94,
-      "cashSell": 85.28,
+      "buy": 85.066,
+      "sell": 85.406,
+      "cashBuy": 85.066,
+      "cashSell": 85.406,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:37:37+08:00",
+      "publishedAt": "2026-12-08T17:56:37+08:00",
       "bankId": "cmb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://fx.cmbchina.com/api/v1/fx/rate"
     },
     {
       "currency": "USD",
-      "buy": 665.591,
-      "sell": 668.492,
-      "cashBuy": 665.591,
-      "cashSell": 668.492,
+      "buy": 666.185,
+      "sell": 669.089,
+      "cashBuy": 666.185,
+      "cashSell": 669.089,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:37:37+08:00",
+      "publishedAt": "2026-12-08T17:56:37+08:00",
       "bankId": "cmb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://fx.cmbchina.com/api/v1/fx/rate"
     },
     {
       "currency": "JPY",
-      "buy": 4.14218,
-      "sell": 4.17546,
-      "cashBuy": 4.14218,
-      "cashSell": 4.17546,
+      "buy": 4.13917,
+      "sell": 4.17241,
+      "cashBuy": 4.13917,
+      "cashSell": 4.17241,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:37:37+08:00",
+      "publishedAt": "2026-12-08T17:56:37+08:00",
       "bankId": "cmb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://fx.cmbchina.com/api/v1/fx/rate"
     },
     {
       "currency": "HKD",
-      "buy": 84.93,
-      "sell": 85.26,
-      "cashBuy": 84.93,
-      "cashSell": 85.26,
+      "buy": 85.08,
+      "sell": 85.38,
+      "cashBuy": 85.08,
+      "cashSell": 85.38,
       "unit": 100,
       "publishedAt": "2026-12-08",
       "bankId": "bob",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.bankofbeijing.com.cn/api/foreignRate/queryList"
     },
     {
       "currency": "USD",
-      "buy": 665.18,
-      "sell": 668.3,
-      "cashBuy": 665.18,
-      "cashSell": 668.3,
+      "buy": 665.9,
+      "sell": 668.8,
+      "cashBuy": 665.9,
+      "cashSell": 668.8,
       "unit": 100,
       "publishedAt": "2026-12-08",
       "bankId": "bob",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.bankofbeijing.com.cn/api/foreignRate/queryList"
     },
     {
       "currency": "JPY",
-      "buy": 4.1445,
-      "sell": 4.1726,
-      "cashBuy": 4.1445,
-      "cashSell": 4.1726,
+      "buy": 4.1425,
+      "sell": 4.1687,
+      "cashBuy": 4.1425,
+      "cashSell": 4.1687,
       "unit": 100,
       "publishedAt": "2026-12-08",
       "bankId": "bob",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.bankofbeijing.com.cn/api/foreignRate/queryList"
     },
     {
       "currency": "HKD",
-      "buy": 84.87,
-      "sell": 85.3,
-      "cashBuy": 84.87,
-      "cashSell": 85.3,
+      "buy": 85.0,
+      "sell": 85.43,
+      "cashBuy": 85.0,
+      "cashSell": 85.43,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:36:59+08:00",
+      "publishedAt": "2026-12-08T17:55:59+08:00",
       "bankId": "icbc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://papi.icbc.com.cn/exchanges/ns/getLatest"
-    },
-    {
-      "currency": "USD",
-      "buy": 664.88,
-      "sell": 668.35,
-      "cashBuy": 664.88,
-      "cashSell": 668.35,
-      "unit": 100,
-      "publishedAt": "2026-12-08T03:00:48+08:00",
-      "bankId": "icbc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "source": "https://papi.icbc.com.cn/exchanges/ns/getLatest"
-    },
-    {
-      "currency": "JPY",
-      "buy": 4.1375,
-      "sell": 4.1758,
-      "cashBuy": 4.1375,
-      "cashSell": 4.1758,
-      "unit": 100,
-      "publishedAt": "2026-12-08T07:36:59+08:00",
-      "bankId": "icbc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "source": "https://papi.icbc.com.cn/exchanges/ns/getLatest"
-    },
-    {
-      "currency": "HKD",
-      "buy": 84.924,
-      "sell": 85.265,
-      "cashBuy": 84.924,
-      "cashSell": 85.265,
-      "unit": 100,
-      "publishedAt": "2026-12-08T07:37:39+08:00",
-      "bankId": "abc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "source": "https://ewealth.abchina.com/app/data/api/DataService/ExchangeRateV2"
-    },
-    {
-      "currency": "USD",
-      "buy": 665.367,
-      "sell": 668.167,
-      "cashBuy": 665.367,
-      "cashSell": 668.167,
-      "unit": 100,
-      "publishedAt": "2026-12-08T07:37:39+08:00",
-      "bankId": "abc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "source": "https://ewealth.abchina.com/app/data/api/DataService/ExchangeRateV2"
-    },
-    {
-      "currency": "JPY",
-      "buy": 4.143,
-      "sell": 4.172,
-      "cashBuy": 4.143,
-      "cashSell": 4.172,
-      "unit": 100,
-      "publishedAt": "2026-12-08T07:37:39+08:00",
-      "bankId": "abc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "source": "https://ewealth.abchina.com/app/data/api/DataService/ExchangeRateV2"
-    },
-    {
-      "currency": "USD",
-      "buy": 665.1,
-      "sell": 668.0,
-      "cashBuy": 665.1,
-      "cashSell": null,
-      "unit": 100,
-      "publishedAt": "2026-12-07T08:59:04+08:00",
-      "bankId": "psbc",
-      "fetchedAt": "2026-12-07T08:59:11+08:00",
-      "source": "https://s.psbc.com/portal/PsbcService/foreignexchange/curr"
-    },
-    {
-      "currency": "HKD",
-      "buy": 84.88,
-      "sell": 85.25,
-      "cashBuy": 84.88,
-      "cashSell": null,
-      "unit": 100,
-      "publishedAt": "2026-12-07T08:59:05+08:00",
-      "bankId": "psbc",
-      "fetchedAt": "2026-12-07T08:59:11+08:00",
-      "source": "https://s.psbc.com/portal/PsbcService/foreignexchange/curr"
-    },
-    {
-      "currency": "JPY",
-      "buy": 4.121,
-      "sell": 4.1692,
-      "cashBuy": 4.121,
-      "cashSell": null,
-      "unit": 100,
-      "publishedAt": "2026-12-07T08:59:05+08:00",
-      "bankId": "psbc",
-      "fetchedAt": "2026-12-07T08:59:11+08:00",
-      "source": "https://s.psbc.com/portal/PsbcService/foreignexchange/curr"
-    },
-    {
-      "currency": "HKD",
-      "buy": 84.93,
-      "sell": 85.32,
-      "cashBuy": 84.93,
-      "cashSell": 85.32,
-      "unit": 100,
-      "publishedAt": "2026-12-07T22:55:00+08:00",
-      "bankId": "bocom",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "source": "https://www.bankcomm.com/SITE/queryExchangeResult.do"
-    },
-    {
-      "currency": "JPY",
-      "buy": 4.1455,
-      "sell": 4.17711,
-      "cashBuy": 4.1455,
-      "cashSell": 4.17711,
-      "unit": 100,
-      "publishedAt": "2026-12-07T22:55:00+08:00",
-      "bankId": "bocom",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "source": "https://www.bankcomm.com/SITE/queryExchangeResult.do"
     },
     {
       "currency": "USD",
       "buy": 665.49,
-      "sell": 668.35,
+      "sell": 668.96,
       "cashBuy": 665.49,
-      "cashSell": 668.35,
+      "cashSell": 668.96,
       "unit": 100,
-      "publishedAt": "2026-12-07T22:55:00+08:00",
+      "publishedAt": "2026-12-08T17:55:59+08:00",
+      "bankId": "icbc",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://papi.icbc.com.cn/exchanges/ns/getLatest"
+    },
+    {
+      "currency": "JPY",
+      "buy": 4.1349,
+      "sell": 4.1732,
+      "cashBuy": 4.1349,
+      "cashSell": 4.1732,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:55:59+08:00",
+      "bankId": "icbc",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://papi.icbc.com.cn/exchanges/ns/getLatest"
+    },
+    {
+      "currency": "HKD",
+      "buy": 85.054,
+      "sell": 85.395,
+      "cashBuy": 85.054,
+      "cashSell": 85.395,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:56:13+08:00",
+      "bankId": "abc",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://ewealth.abchina.com/app/data/api/DataService/ExchangeRateV2"
+    },
+    {
+      "currency": "USD",
+      "buy": 666.015,
+      "sell": 668.818,
+      "cashBuy": 666.015,
+      "cashSell": 668.818,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:56:13+08:00",
+      "bankId": "abc",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://ewealth.abchina.com/app/data/api/DataService/ExchangeRateV2"
+    },
+    {
+      "currency": "JPY",
+      "buy": 4.141,
+      "sell": 4.17,
+      "cashBuy": 4.141,
+      "cashSell": 4.17,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:56:13+08:00",
+      "bankId": "abc",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://ewealth.abchina.com/app/data/api/DataService/ExchangeRateV2"
+    },
+    {
+      "currency": "USD",
+      "buy": 666.04,
+      "sell": 668.85,
+      "cashBuy": 666.04,
+      "cashSell": null,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:56:23+08:00",
+      "bankId": "psbc",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://s.psbc.com/portal/PsbcService/foreignexchange/curr"
+    },
+    {
+      "currency": "HKD",
+      "buy": 85.04,
+      "sell": 85.41,
+      "cashBuy": 85.04,
+      "cashSell": null,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:56:24+08:00",
+      "bankId": "psbc",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://s.psbc.com/portal/PsbcService/foreignexchange/curr"
+    },
+    {
+      "currency": "JPY",
+      "buy": 4.1315,
+      "sell": 4.1791,
+      "cashBuy": 4.1315,
+      "cashSell": null,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:56:25+08:00",
+      "bankId": "psbc",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://s.psbc.com/portal/PsbcService/foreignexchange/curr"
+    },
+    {
+      "currency": "HKD",
+      "buy": 85.05,
+      "sell": 85.44,
+      "cashBuy": 85.05,
+      "cashSell": 85.44,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:50:00+08:00",
       "bankId": "bocom",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://www.bankcomm.com/SITE/queryExchangeResult.do"
+    },
+    {
+      "currency": "JPY",
+      "buy": 4.14114,
+      "sell": 4.17271,
+      "cashBuy": 4.14114,
+      "cashSell": 4.17271,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:50:00+08:00",
+      "bankId": "bocom",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.bankcomm.com/SITE/queryExchangeResult.do"
     },
     {
       "currency": "USD",
-      "buy": 665.47,
-      "sell": 668.59,
+      "buy": 666.17,
+      "sell": 669.03,
+      "cashBuy": 666.17,
+      "cashSell": 669.03,
+      "unit": 100,
+      "publishedAt": "2026-12-08T17:50:00+08:00",
+      "bankId": "bocom",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "source": "https://www.bankcomm.com/SITE/queryExchangeResult.do"
+    },
+    {
+      "currency": "USD",
+      "buy": 666.19,
+      "sell": 669.08,
       "cashBuy": null,
       "cashSell": null,
       "unit": 100,
-      "publishedAt": "2026-12-08T03:00:05+08:00",
+      "publishedAt": "2026-12-08T17:55:15+08:00",
       "bankId": "citic",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://etrade.citicbank.com/portalweb/cms/getForeignExchRate.htm"
     },
     {
       "currency": "JPY",
-      "buy": 4.1368,
-      "sell": 4.1802,
+      "buy": 4.1351,
+      "sell": 4.1767,
       "cashBuy": null,
       "cashSell": null,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:33:44+08:00",
+      "publishedAt": "2026-12-08T17:55:49+08:00",
       "bankId": "citic",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://etrade.citicbank.com/portalweb/cms/getForeignExchRate.htm"
     },
     {
       "currency": "HKD",
-      "buy": 84.92,
-      "sell": 85.291,
+      "buy": 85.065,
+      "sell": 85.399,
       "cashBuy": null,
       "cashSell": null,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:36:50+08:00",
+      "publishedAt": "2026-12-08T17:55:47+08:00",
       "bankId": "citic",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://etrade.citicbank.com/portalweb/cms/getForeignExchRate.htm"
     },
     {
       "currency": "HKD",
-      "buy": 84.93,
-      "sell": 85.28,
-      "cashBuy": 84.34,
-      "cashSell": 85.28,
+      "buy": 85.04,
+      "sell": 85.39,
+      "cashBuy": 84.44,
+      "cashSell": 85.39,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:30:23+08:00",
+      "publishedAt": "2026-12-08T17:50:34+08:00",
       "bankId": "spdb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.spdb.com.cn/api/search"
     },
     {
       "currency": "USD",
-      "buy": 665.33,
-      "sell": 668.75,
-      "cashBuy": 660.07,
-      "cashSell": 668.68,
+      "buy": 666.12,
+      "sell": 669.19,
+      "cashBuy": 661.62,
+      "cashSell": 669.19,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:30:23+08:00",
+      "publishedAt": "2026-12-08T17:50:34+08:00",
       "bankId": "spdb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.spdb.com.cn/api/search"
     },
     {
       "currency": "JPY",
-      "buy": 4.14075,
-      "sell": 4.17485,
-      "cashBuy": 4.02475,
-      "cashSell": 4.17485,
+      "buy": 4.13844,
+      "sell": 4.17253,
+      "cashBuy": 4.0225,
+      "cashSell": 4.17253,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:30:23+08:00",
+      "publishedAt": "2026-12-08T17:50:34+08:00",
       "bankId": "spdb",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://www.spdb.com.cn/api/search"
     },
     {
       "currency": "HKD",
-      "buy": 84.97,
-      "sell": 85.3,
-      "cashBuy": 84.26,
-      "cashSell": 85.28,
+      "buy": 85.11,
+      "sell": 85.43,
+      "cashBuy": 84.39,
+      "cashSell": 85.41,
       "unit": 100,
       "publishedAt": null,
       "bankId": "cib",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://personalbank.cib.com.cn/pers/main/pubinfo/ifxQuotationQuery/list?_search=false&dataSet.rows=80&dataSet.page=1&dataSet.sidx=&dataSet.sort=asc"
     },
     {
       "currency": "USD",
-      "buy": 665.76,
-      "sell": 668.3,
-      "cashBuy": 660.16,
-      "cashSell": 668.16,
+      "buy": 666.37,
+      "sell": 668.91,
+      "cashBuy": 660.77,
+      "cashSell": 668.77,
       "unit": 100,
       "publishedAt": null,
       "bankId": "cib",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://personalbank.cib.com.cn/pers/main/pubinfo/ifxQuotationQuery/list?_search=false&dataSet.rows=80&dataSet.page=1&dataSet.sidx=&dataSet.sort=asc"
     },
     {
@@ -504,52 +503,52 @@
       "buy": 4.14,
       "sell": 4.18,
       "cashBuy": 4.01,
-      "cashSell": 4.18,
+      "cashSell": 4.17,
       "unit": 100,
       "publishedAt": null,
       "bankId": "cib",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://personalbank.cib.com.cn/pers/main/pubinfo/ifxQuotationQuery/list?_search=false&dataSet.rows=80&dataSet.page=1&dataSet.sidx=&dataSet.sort=asc"
     },
     {
       "currency": "USD",
-      "buy": 665.37,
-      "sell": 668.57,
-      "cashBuy": 660.04,
+      "buy": 666.05,
+      "sell": 669.05,
+      "cashBuy": 660.71,
       "cashSell": null,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:00:00+08:00",
+      "publishedAt": "2026-12-08T17:50:00+08:00",
       "bankId": "bosc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://huilv.qqday.com/result/bosc.json"
     },
     {
       "currency": "JPY",
-      "buy": 4.1385,
-      "sell": 4.1756,
-      "cashBuy": 4.0056,
+      "buy": 4.1383,
+      "sell": 4.172,
+      "cashBuy": 4.0054,
       "cashSell": null,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:00:00+08:00",
+      "publishedAt": "2026-12-08T17:50:00+08:00",
       "bankId": "bosc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://huilv.qqday.com/result/bosc.json"
     },
     {
       "currency": "HKD",
-      "buy": 84.89,
-      "sell": 85.31,
-      "cashBuy": 84.21,
+      "buy": 85.03,
+      "sell": 85.42,
+      "cashBuy": 84.35,
       "cashSell": null,
       "unit": 100,
-      "publishedAt": "2026-12-08T07:00:00+08:00",
+      "publishedAt": "2026-12-08T17:50:00+08:00",
       "bankId": "bosc",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
       "source": "https://huilv.qqday.com/result/bosc.json"
     }
   ],
   "network": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "quotes": [
       {
         "currency": "CNY",
@@ -558,63 +557,63 @@
       },
       {
         "currency": "HKD",
-        "rate": 0.8528,
+        "rate": 0.8534,
         "settlement": "CNY"
       },
       {
         "currency": "JPY",
-        "rate": 0.04162,
+        "rate": 0.041797,
         "settlement": "CNY"
       },
       {
         "currency": "USD",
-        "rate": 6.6833,
+        "rate": 6.6892,
         "settlement": "CNY"
       }
     ],
-    "source": "https://www.unionpayintl.com/upload/jfimg/20261207.json",
+    "source": "https://www.unionpayintl.com/upload/jfimg/20261208.json",
     "pageUrl": "https://www.unionpayintl.com/cardholderServ/serviceCenter/rate?language=cn",
-    "fetchedAt": "2026-12-07T17:40:35+08:00",
-    "attemptedAt": "2026-12-08T07:37:38+08:00",
-    "status": "error"
+    "fetchedAt": "2026-12-08T17:56:38+08:00",
+    "attemptedAt": "2026-12-08T17:56:38+08:00",
+    "status": "ok"
   },
   "offshore": {
     "date": "2026-12-08",
-    "publishedAt": "2026-12-08T07:32:57+08:00",
+    "publishedAt": "2026-12-08T17:52:55+08:00",
     "quotes": [
       {
         "currency": "CNY",
-        "buy": 116.807,
-        "sell": 118.08,
+        "buy": 116.736,
+        "sell": 118.007,
         "unit": 100,
         "settlement": "HKD"
       },
       {
         "currency": "CNH",
-        "buy": 116.853,
-        "sell": 118.224,
+        "buy": 116.652,
+        "sell": 118.02,
         "unit": 100,
         "settlement": "HKD"
       },
       {
         "currency": "USD",
-        "buy": 781.06,
-        "sell": 786.08,
+        "buy": 780.58,
+        "sell": 785.6,
         "unit": 100,
         "settlement": "HKD"
       },
       {
         "currency": "JPY",
-        "buy": 4.853,
-        "sell": 4.919,
+        "buy": 4.844,
+        "sell": 4.91,
         "unit": 100,
         "settlement": "HKD"
       }
     ],
     "source": "https://www.bochk.com/whk/rates/exchangeRatesHKD/exchangeRatesHKD-input.action?lang=cn",
     "pageUrl": "https://www.bochk.com/sc/investment/rates/hkdrates.html",
-    "fetchedAt": "2026-12-08T07:37:38+08:00",
-    "attemptedAt": "2026-12-08T07:37:38+08:00",
+    "fetchedAt": "2026-12-08T17:56:38+08:00",
+    "attemptedAt": "2026-12-08T17:56:38+08:00",
     "status": "ok"
   },
   "hkBanks": [
@@ -627,16 +626,16 @@
       "quote": {
         "sourceCurrency": "CNY",
         "market": "unspecified",
-        "buy": 116.79,
-        "sell": 118.21,
+        "buy": 116.63,
+        "sell": 118.05,
         "unit": 100,
         "settlement": "HKD"
       },
-      "publishedAt": "2026-12-08T07:28:45+08:00",
+      "publishedAt": "2026-12-08T17:41:06+08:00",
       "timeKind": "quote",
       "status": "ok",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "citichk",
@@ -655,8 +654,8 @@
       "publishedAt": "2026-12-03T21:40:00+08:00",
       "timeKind": "query",
       "status": "ok",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "ccbhk",
@@ -667,16 +666,16 @@
       "quote": {
         "sourceCurrency": "RMB",
         "market": "unspecified",
-        "buy": 116.7,
-        "sell": 118.27,
+        "buy": 116.58,
+        "sell": 118.11,
         "unit": 100,
         "settlement": "HKD"
       },
-      "publishedAt": "2026-12-07T23:42:31.030000+08:00",
+      "publishedAt": "2026-12-08T17:41:25.970000+08:00",
       "timeKind": "quote",
       "status": "ok",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "icbchk",
@@ -687,16 +686,16 @@
       "quote": {
         "sourceCurrency": "CNY",
         "market": "unspecified",
-        "buy": 116.746,
-        "sell": 118.246,
+        "buy": 116.577,
+        "sell": 118.077,
         "unit": 100,
         "settlement": "HKD"
       },
-      "publishedAt": "2026-12-08T07:20:04.581974+08:00",
+      "publishedAt": "2026-12-08T17:40:05.112564+08:00",
       "timeKind": "quote",
       "status": "ok",
-      "fetchedAt": "2026-12-08T07:37:38+08:00",
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "fetchedAt": "2026-12-08T17:56:38+08:00",
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     },
     {
       "id": "za",
@@ -706,7 +705,7 @@
       "note": "个人最新汇率需在 ZA Bank App 查询；人民币自动报价未接入。",
       "status": "unavailable",
       "quote": null,
-      "attemptedAt": "2026-12-08T07:37:38+08:00"
+      "attemptedAt": "2026-12-08T17:56:38+08:00"
     }
   ]
 }
