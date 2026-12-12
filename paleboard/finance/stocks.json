@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T06:55:55+08:00",
+  "generatedAt": "2026-12-12T20:11:35+08:00",
   "indices": [
     {
       "id": "ndx",
@@ -9,7 +9,7 @@
       "market": "US",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/",
-      "attemptedAt": "2026-12-12T06:55:55+08:00",
+      "attemptedAt": "2026-12-12T20:11:35+08:00",
       "status": "ok",
       "bars": [
         {
@@ -1057,13 +1057,13 @@
         },
         {
           "date": "2026-12-11",
-          "open": 26015.5078125,
-          "high": 26496.60546875,
+          "open": 26015.509765625,
+          "high": 26496.609375,
           "low": 25946.830078125,
-          "close": 26312.845703125
+          "close": 26312.849609375
         }
       ],
-      "fetchedAt": "2026-12-12T06:55:55+08:00",
+      "fetchedAt": "2026-12-12T20:11:35+08:00",
       "asOf": "2026-12-11"
     },
     {
@@ -1073,7 +1073,7 @@
       "market": "US",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "attemptedAt": "2026-12-12T06:55:55+08:00",
+      "attemptedAt": "2026-12-12T20:11:35+08:00",
       "status": "ok",
       "bars": [
         {
@@ -2127,7 +2127,7 @@
           "close": 7066.169921875
         }
       ],
-      "fetchedAt": "2026-12-12T06:55:55+08:00",
+      "fetchedAt": "2026-12-12T20:11:35+08:00",
       "asOf": "2026-12-11"
     },
     {
@@ -2137,7 +2137,7 @@
       "market": "CN",
       "source": "腾讯证券",
       "sourceUrl": "https://gu.qq.com/sh000300/zs",
-      "attemptedAt": "2026-12-12T06:55:55+08:00",
+      "attemptedAt": "2026-12-12T20:11:35+08:00",
       "status": "ok",
       "bars": [
         {
@@ -3191,7 +3191,7 @@
           "low": 3952.37
         }
       ],
-      "fetchedAt": "2026-12-12T06:55:55+08:00",
+      "fetchedAt": "2026-12-12T20:11:35+08:00",
       "asOf": "2026-12-11"
     },
     {
@@ -3201,7 +3201,7 @@
       "market": "CN",
       "source": "腾讯证券",
       "sourceUrl": "https://gu.qq.com/sh000905/zs",
-      "attemptedAt": "2026-12-12T06:55:55+08:00",
+      "attemptedAt": "2026-12-12T20:11:35+08:00",
       "status": "ok",
       "bars": [
         {
@@ -4255,7 +4255,7 @@
           "low": 6405.75
         }
       ],
-      "fetchedAt": "2026-12-12T06:55:55+08:00",
+      "fetchedAt": "2026-12-12T20:11:35+08:00",
       "asOf": "2026-12-11"
     }
   ]
