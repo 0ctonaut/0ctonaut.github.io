@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T01:55:42+08:00",
+  "generatedAt": "2026-12-23T06:46:16+08:00",
   "indices": [
     {
       "id": "ndx",
@@ -9,7 +9,7 @@
       "market": "US",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/",
-      "attemptedAt": "2026-12-23T01:55:42+08:00",
+      "attemptedAt": "2026-12-23T06:46:16+08:00",
       "status": "ok",
       "bars": [
         {
@@ -1060,10 +1060,10 @@
           "open": 27504.841796875,
           "high": 27551.22265625,
           "low": 27290.380859375,
-          "close": 27359.509765625
+          "close": 27528.255859375
         }
       ],
-      "fetchedAt": "2026-12-23T01:55:42+08:00",
+      "fetchedAt": "2026-12-23T06:46:16+08:00",
       "asOf": "2026-12-22"
     },
     {
@@ -1073,7 +1073,7 @@
       "market": "US",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "attemptedAt": "2026-12-23T01:55:42+08:00",
+      "attemptedAt": "2026-12-23T06:46:16+08:00",
       "status": "ok",
       "bars": [
         {
@@ -2122,12 +2122,12 @@
         {
           "date": "2026-12-22",
           "open": 7313.68017578125,
-          "high": 7319.7001953125,
+          "high": 7322.5400390625,
           "low": 7277.35986328125,
-          "close": 7291.35009765625
+          "close": 7318.06982421875
         }
       ],
-      "fetchedAt": "2026-12-23T01:55:42+08:00",
+      "fetchedAt": "2026-12-23T06:46:16+08:00",
       "asOf": "2026-12-22"
     },
     {
@@ -2137,7 +2137,7 @@
       "market": "CN",
       "source": "腾讯证券",
       "sourceUrl": "https://gu.qq.com/sh000300/zs",
-      "attemptedAt": "2026-12-23T01:55:42+08:00",
+      "attemptedAt": "2026-12-23T06:46:16+08:00",
       "status": "ok",
       "bars": [
         {
@@ -3191,7 +3191,7 @@
           "low": 3947.67
         }
       ],
-      "fetchedAt": "2026-12-23T01:55:42+08:00",
+      "fetchedAt": "2026-12-23T06:46:16+08:00",
       "asOf": "2026-12-22"
     },
     {
@@ -3201,7 +3201,7 @@
       "market": "CN",
       "source": "腾讯证券",
       "sourceUrl": "https://gu.qq.com/sh000905/zs",
-      "attemptedAt": "2026-12-23T01:55:42+08:00",
+      "attemptedAt": "2026-12-23T06:46:16+08:00",
       "status": "ok",
       "bars": [
         {
@@ -4255,7 +4255,7 @@
           "low": 6479.43
         }
       ],
-      "fetchedAt": "2026-12-23T01:55:42+08:00",
+      "fetchedAt": "2026-12-23T06:46:16+08:00",
       "asOf": "2026-12-22"
     }
   ]
