@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:06:44+08:00",
+  "generatedAt": "2026-12-23T19:12:01+08:00",
   "indices": [
     {
       "id": "ndx",
@@ -9,8 +9,7 @@
       "market": "US",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/",
-      "attemptedAt": "2026-12-23T11:06:44+08:00",
-      "status": "ok",
+      "attemptedAt": "2026-12-23T19:12:01+08:00",
       "bars": [
         {
           "date": "2026-05-20",
@@ -1064,7 +1063,8 @@
         }
       ],
       "fetchedAt": "2026-12-23T11:06:44+08:00",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-22",
+      "status": "error"
     },
     {
       "id": "sp500",
@@ -1073,8 +1073,7 @@
       "market": "US",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "attemptedAt": "2026-12-23T11:06:44+08:00",
-      "status": "ok",
+      "attemptedAt": "2026-12-23T19:12:01+08:00",
       "bars": [
         {
           "date": "2026-05-20",
@@ -2128,7 +2127,8 @@
         }
       ],
       "fetchedAt": "2026-12-23T11:06:44+08:00",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-22",
+      "status": "error"
     },
     {
       "id": "csi300",
@@ -2137,7 +2137,7 @@
       "market": "CN",
       "source": "腾讯证券",
       "sourceUrl": "https://gu.qq.com/sh000300/zs",
-      "attemptedAt": "2026-12-23T11:06:44+08:00",
+      "attemptedAt": "2026-12-23T19:12:01+08:00",
       "status": "ok",
       "bars": [
         {
@@ -3186,12 +3186,12 @@
         {
           "date": "2026-12-23",
           "open": 3948.95,
-          "close": 3953.48,
+          "close": 3929.45,
           "high": 3964.73,
-          "low": 3948.95
+          "low": 3915.95
         }
       ],
-      "fetchedAt": "2026-12-23T11:06:44+08:00",
+      "fetchedAt": "2026-12-23T19:12:01+08:00",
       "asOf": "2026-12-23"
     },
     {
@@ -3201,7 +3201,7 @@
       "market": "CN",
       "source": "腾讯证券",
       "sourceUrl": "https://gu.qq.com/sh000905/zs",
-      "attemptedAt": "2026-12-23T11:06:44+08:00",
+      "attemptedAt": "2026-12-23T19:12:01+08:00",
       "status": "ok",
       "bars": [
         {
@@ -4250,12 +4250,12 @@
         {
           "date": "2026-12-23",
           "open": 6467.76,
-          "close": 6459.31,
+          "close": 6376.7,
           "high": 6490.44,
-          "low": 6448.49
+          "low": 6362.81
         }
       ],
-      "fetchedAt": "2026-12-23T11:06:44+08:00",
+      "fetchedAt": "2026-12-23T19:12:01+08:00",
       "asOf": "2026-12-23"
     }
   ]
