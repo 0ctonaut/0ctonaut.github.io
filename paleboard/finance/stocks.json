@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T05:48:59+08:00",
+  "generatedAt": "2026-12-31T10:11:38+08:00",
   "indices": [
     {
       "id": "ndx",
@@ -9,7 +9,7 @@
       "market": "US",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/",
-      "attemptedAt": "2026-12-31T05:48:59+08:00",
+      "attemptedAt": "2026-12-31T10:11:38+08:00",
       "status": "ok",
       "bars": [
         {
@@ -1063,7 +1063,7 @@
           "close": 27555.18359375
         }
       ],
-      "fetchedAt": "2026-12-31T05:48:59+08:00",
+      "fetchedAt": "2026-12-31T10:11:38+08:00",
       "asOf": "2026-12-30"
     },
     {
@@ -1073,7 +1073,7 @@
       "market": "US",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "attemptedAt": "2026-12-31T05:48:59+08:00",
+      "attemptedAt": "2026-12-31T10:11:38+08:00",
       "status": "ok",
       "bars": [
         {
@@ -2127,7 +2127,7 @@
           "close": 7331.43994140625
         }
       ],
-      "fetchedAt": "2026-12-31T05:48:59+08:00",
+      "fetchedAt": "2026-12-31T10:11:38+08:00",
       "asOf": "2026-12-30"
     },
     {
@@ -2137,16 +2137,9 @@
       "market": "CN",
       "source": "腾讯证券",
       "sourceUrl": "https://gu.qq.com/sh000300/zs",
-      "attemptedAt": "2026-12-31T05:48:59+08:00",
+      "attemptedAt": "2026-12-31T10:11:38+08:00",
       "status": "ok",
       "bars": [
-        {
-          "date": "2026-05-26",
-          "open": 4900.12,
-          "close": 4947.85,
-          "high": 4952.74,
-          "low": 4892.68
-        },
         {
           "date": "2026-05-27",
           "open": 4940.95,
@@ -3189,10 +3182,17 @@
           "close": 3950.52,
           "high": 3959.45,
           "low": 3901.5
+        },
+        {
+          "date": "2026-12-31",
+          "open": 3944.17,
+          "close": 3947.51,
+          "high": 3959.21,
+          "low": 3943.57
         }
       ],
-      "fetchedAt": "2026-12-31T05:48:59+08:00",
-      "asOf": "2026-12-30"
+      "fetchedAt": "2026-12-31T10:11:38+08:00",
+      "asOf": "2026-12-31"
     },
     {
       "id": "csi500",
@@ -3201,16 +3201,9 @@
       "market": "CN",
       "source": "腾讯证券",
       "sourceUrl": "https://gu.qq.com/sh000905/zs",
-      "attemptedAt": "2026-12-31T05:48:59+08:00",
+      "attemptedAt": "2026-12-31T10:11:38+08:00",
       "status": "ok",
       "bars": [
-        {
-          "date": "2026-05-26",
-          "open": 8665.44,
-          "close": 8658.62,
-          "high": 8673.21,
-          "low": 8529.67
-        },
         {
           "date": "2026-05-27",
           "open": 8659.22,
@@ -4253,10 +4246,17 @@
           "close": 6311.39,
           "high": 6367.29,
           "low": 6245.53
+        },
+        {
+          "date": "2026-12-31",
+          "open": 6293.53,
+          "close": 6366.62,
+          "high": 6366.81,
+          "low": 6293.53
         }
       ],
-      "fetchedAt": "2026-12-31T05:48:59+08:00",
-      "asOf": "2026-12-30"
+      "fetchedAt": "2026-12-31T10:11:38+08:00",
+      "asOf": "2026-12-31"
     }
   ]
 }
